@@ -1,0 +1,73 @@
+{
+  "id": "./",
+  "name": "الخباط — نبض الأبهر البطني ودليل كبار السن",
+  "short_name": "الخباط",
+  "description": "دليل طبي تفاعلي عن نبض الأبهر البطني وتمدد الأبهر عند كبار السن: الأعراض، التشخيص، المؤشرات الحيوية، العلاج، الوقاية، وأدوات تقييم.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "orientation": "portrait-primary",
+  "background_color": "#f7f4ec",
+  "theme_color": "#0e4f4a",
+  "categories": ["medical", "health", "education"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "تقييم الأعراض",
+      "short_name": "الأعراض",
+      "description": "توجيه سريع حسب الأعراض",
+      "url": "./index.html#symptoms",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "مقياس القطر",
+      "short_name": "القياس",
+      "description": "قياس قطر الأبهر والمتابعة",
+      "url": "./index.html#measure",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "علامات الطوارئ",
+      "short_name": "طوارئ",
+      "description": "متى تتصل بالإسعاف فوراً",
+      "url": "./index.html#emergency",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Version française",
+      "short_name": "Français",
+      "description": "Guide interactif en français sur les battements de l’aorte abdominale",
+      "url": "./fr.html",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
