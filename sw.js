@@ -2,7 +2,7 @@
    الخباط — Service Worker
    استراتيجية: network-first للصفحات، cache-first للأصول الثابتة
    ========================================================================== */
-const CACHE_NAME = "khbat-v1.2.0";
+const CACHE_NAME = "khbat-v1.3.0";
 
 const PRECACHE = [
   "./",
